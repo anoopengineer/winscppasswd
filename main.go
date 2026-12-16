@@ -5,7 +5,7 @@ import (
 	"os"
 	"runtime"
 	"strconv"
-	"github.com/go-ini/ini"
+	"gopkg.in/ini.v1"
 	"strings"
 	"os/user"
 	"log"
